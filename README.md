@@ -1,3 +1,8 @@
+**Eco-Finds Marketplace**
+EcoFinds is a sustainable second-hand marketplace that promotes eco-conscious shopping by enabling users to list, browse, and purchase pre-loved products with ease. Built for hackathon, the MVP includes authentication, product listings, search filters, and a simple purchase flow.
+
+
+
 # Getting Started with Create React App
 
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
